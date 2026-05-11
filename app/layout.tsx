@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Pilot Platform",
+  title: "BRAND Platform",
   description: "Multi-tenant e-commerce analytics and AI copilot platform.",
 };
 

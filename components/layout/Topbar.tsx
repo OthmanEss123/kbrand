@@ -1,15 +1,13 @@
-import { Bell, HelpCircle, RefreshCw, Search, ShieldCheck, Sparkles } from "lucide-react";
+import { Bell, HelpCircle, RefreshCw, Search, ShieldCheck } from "lucide-react";
 import Link from "next/link";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 
 export function Topbar() {
   return (
     <header className="flex h-14 shrink-0 items-center justify-between border-b border-border bg-background/90 px-3 backdrop-blur-xl sm:px-5">
       <div className="flex min-w-0 items-center gap-3">
-        <Link href="/" className="flex items-center gap-2 md:hidden">
-          <span className="flex h-8 w-8 items-center justify-center rounded-md border border-border bg-surface">
-            <Sparkles className="h-4 w-4" />
-          </span>
-          <span className="text-sm font-semibold">Pilot</span>
+        <Link href="/" className="flex items-center md:hidden">
+          <BrandLogo compact className="h-8" />
         </Link>
         <div className="hidden items-center gap-2 text-sm text-muted-foreground sm:flex">
           <span>Dashboard</span>

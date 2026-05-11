@@ -109,7 +109,7 @@ export default function DashboardPage() {
             <div className="mt-5 overflow-hidden rounded-lg border border-border bg-surface shadow-sm">
               <div className="flex items-center gap-2 border-b border-border px-4 py-3 text-sm text-muted-foreground">
                 <Search className="h-4 w-4" />
-                Ask Pilot anything about revenue, ads, stock, customers, or anomalies
+                Ask BRAND anything about revenue, ads, stock, customers, or anomalies
               </div>
               <div className="p-4">
                 <textarea

@@ -1,16 +1,14 @@
 import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 
 export function Navbar() {
   return (
     <header className="fixed left-0 right-0 top-0 z-50 border-b border-border/70 bg-background/90 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-8">
-          <Link href="/" className="flex items-center gap-2 text-sm font-semibold">
-            <span className="flex h-7 w-7 items-center justify-center rounded-md border border-border bg-surface text-foreground shadow-sm">
-              <Sparkles className="h-4 w-4" />
-            </span>
-            Pilot Platform
+          <Link href="/" className="flex items-center">
+            <BrandLogo compact className="h-9" />
           </Link>
 
           <nav className="hidden items-center gap-6 text-sm font-medium text-muted-foreground lg:flex">

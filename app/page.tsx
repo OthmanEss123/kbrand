@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 import {
   ArrowRight,
   BarChart3,
@@ -33,7 +34,7 @@ import {
   Zap,
 } from "lucide-react";
 
-const tabs = ["Ask Pilot", "Data model", "Workflows", "Reporting"];
+const tabs = ["Ask BRAND", "Data model", "Workflows", "Reporting"];
 
 const navItems = [
   { label: "Platform", href: "#platform" },
@@ -78,7 +79,7 @@ const platformFeatures = [
   },
   {
     title: "Deploy AI",
-    text: "Ask Pilot to explain revenue, detect anomalies, score customers, and prepare daily business actions.",
+    text: "Ask BRAND to explain revenue, detect anomalies, score customers, and prepare daily business actions.",
     icon: Brain,
     action: "Explore copilot",
   },
@@ -157,7 +158,7 @@ export default function HomePage() {
           transition={{ duration: 0.55, ease: easeOutExpo }}
           className="flex h-9 items-center justify-center bg-black px-4 text-center text-sm font-semibold text-white"
         >
-          Ask more from commerce data. Pilot Platform.
+          Ask more from commerce data. BRAND Platform.
           <motion.span animate={{ x: [0, 4, 0] }} transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}>
             <ArrowRight className="ml-2 h-4 w-4" />
           </motion.span>
@@ -171,11 +172,8 @@ export default function HomePage() {
         >
           <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-5">
             <motion.div whileHover={{ y: -1 }} whileTap={{ scale: 0.98 }}>
-              <Link href="/" className="flex items-center gap-2 text-[28px] font-semibold tracking-tight">
-              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-foreground text-background">
-                <Sparkles className="h-5 w-5" />
-              </span>
-              Pilot
+              <Link href="/" className="flex items-center">
+                <BrandLogo className="h-16" />
               </Link>
             </motion.div>
 
@@ -225,7 +223,7 @@ export default function HomePage() {
               className="mx-auto max-w-3xl text-center"
             >
               <motion.p variants={reveal} transition={panelTransition} className="text-xs font-semibold uppercase text-muted-foreground">
-                Introducing Pilot Platform
+                Introducing BRAND Platform
               </motion.p>
               <motion.h1
                 variants={reveal}
@@ -650,7 +648,7 @@ function MockupContent({
           <div className="animate-fade-up mt-5 rounded-xl border border-border bg-background p-4">
             <div className="flex items-center gap-2">
               <span className="animate-soft-pulse h-2 w-2 rounded-full bg-success" />
-              <p className="text-sm font-semibold">Pilot recommendation</p>
+              <p className="text-sm font-semibold">BRAND recommendation</p>
             </div>
             <p className="mt-2 text-sm leading-6 text-muted-foreground">
               Reduce spend on low-ROAS campaigns and restock your top product before the weekend spike.
@@ -853,7 +851,7 @@ function DataModelSection() {
           number="02"
           eyebrow="Adaptive model"
           title="Your business model, reflected in your platform."
-          text="Pilot is shaped around tenants, memberships, orders, products, contacts, campaigns, sessions, metrics, and briefings. The data model stays flexible as each merchant grows."
+          text="BRAND is shaped around tenants, memberships, orders, products, contacts, campaigns, sessions, metrics, and briefings. The data model stays flexible as each merchant grows."
         />
 
         <motion.div variants={fadeScale} transition={panelTransition} className="mt-16 rounded-2xl border border-border bg-background p-3 shadow-sm">
@@ -909,7 +907,7 @@ function BuildFastSection() {
           <p className="text-xs font-semibold uppercase text-muted-foreground">03 / data enrichment</p>
           <h2 className="mt-5 text-4xl font-semibold leading-tight sm:text-5xl">Build fast.</h2>
           <p className="mt-5 max-w-md text-base leading-7 text-muted-foreground">
-            Connect the store stack and let Pilot start building a living performance layer from orders, campaigns,
+            Connect the store stack and let BRAND start building a living performance layer from orders, campaigns,
             sessions, product stock, and customer history.
           </p>
           <motion.div variants={stagger} className="mt-8 flex flex-wrap gap-2">
@@ -986,7 +984,7 @@ function ScaleSection() {
             </h2>
           </motion.div>
           <motion.p variants={reveal} transition={{ ...panelTransition, delay: 0.08 }} className="max-w-xl text-base leading-7 text-muted-foreground">
-            Pilot is built for SaaS scale: tenant isolation, audit logs, billing quotas, health checks, API keys,
+            BRAND is built for SaaS scale: tenant isolation, audit logs, billing quotas, health checks, API keys,
             background syncs, and high-speed analytics for every merchant.
           </motion.p>
         </div>
@@ -1010,7 +1008,7 @@ function ScaleSection() {
 
         <motion.div variants={fadeScale} transition={panelTransition} className="mt-16 rounded-2xl border border-border bg-foreground p-8 text-background shadow-sm lg:flex lg:items-center lg:justify-between">
           <div>
-            <p className="text-sm font-semibold text-background/70">Pilot Platform</p>
+            <p className="text-sm font-semibold text-background/70">BRAND Platform</p>
             <h2 className="mt-3 max-w-2xl text-3xl font-semibold leading-tight">
               Start with a workspace that already understands commerce data.
             </h2>
@@ -1110,7 +1108,7 @@ function ContactSection() {
           <form onSubmit={handleSubmit} className="rounded-xl border border-border bg-background p-5">
             <div className="mb-6 flex items-center justify-between">
               <div>
-                <p className="text-sm font-semibold">Book a Pilot Platform demo</p>
+                <p className="text-sm font-semibold">Book a BRAND Platform demo</p>
                 <p className="mt-1 text-xs text-muted-foreground">Tell us where growth is blocked and we will reply with next steps.</p>
               </div>
               <motion.div
@@ -1171,7 +1169,7 @@ function ContactSection() {
                 id="message"
                 name="message"
                 rows={5}
-                placeholder="Tell us what tools you use and what you want Pilot to solve first."
+                placeholder="Tell us what tools you use and what you want BRAND to solve first."
                 className="mt-2 w-full resize-none rounded-xl border border-border bg-surface px-3 py-3 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-foreground"
               />
             </div>
@@ -1282,11 +1280,8 @@ function Footer() {
     >
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1fr_2fr]">
         <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={panelTransition}>
-          <div className="flex items-center gap-2 text-xl font-semibold">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-black">
-              <Sparkles className="h-4 w-4" />
-            </span>
-            Pilot
+          <div className="inline-flex rounded-md bg-white p-2">
+            <BrandLogo className="h-12" />
           </div>
           <p className="mt-5 max-w-sm text-sm leading-6 text-white/60">
             A SaaS command center for WooCommerce, Google Ads, GA4, analytics, and AI business briefings.
@@ -1308,7 +1303,7 @@ function Footer() {
         </motion.div>
       </div>
       <div className="mx-auto mt-12 flex max-w-6xl flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/45 sm:flex-row sm:items-center sm:justify-between">
-        <p>© 2026 Pilot Platform. All rights reserved.</p>
+        <p>© 2026 BRAND Platform. All rights reserved.</p>
         <div className="flex gap-5">
           <a href="#">Terms</a>
           <a href="#">Privacy</a>
